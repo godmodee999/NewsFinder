@@ -29,7 +29,7 @@ correct_parsed_data = []
 
 for a in parsed_data:
     for b in KEYWORDS:
-        if b in a['text'] or b in a['preview_text']:
+        if b in a['text'] or b in a['preview_text'] or b in a['title']:
             correct_parsed_data.append(a)
 
 for a in correct_parsed_data:
